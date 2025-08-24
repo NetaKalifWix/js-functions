@@ -1,0 +1,14 @@
+1. If you find yourself copy-pasting a block of code — you’re wrong. Extract it to a function.
+Repetition means more maintenance work and more places for bugs to hide.
+
+2. Your naming should tell a story.
+The reader should understand what your code does just by reading the function and variable names.
+
+3. Small functions, single responsibility.
+A function should do one thing well. If it’s doing more than that, split it up.
+
+4. Avoid “magic numbers” and hard-coded values.
+Replace them with named constants so you know what they mean.
+
+5. Refactor regularly — but with purpose.
+Don’t wait until the code is rotten. Make small, intentional improvements as you work.
